@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/student_reg.css" type="text/css" />
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rokkitt:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="box">
+      <h1>Student Registration Form</h1>
+      <div class="from-data">
+        <form>
+          <table>
+            <tr>
+              <td><label for="fullname">Enter Your FullName</label></td>
+              <td>
+                <input
+                  type="text"
+                  id="fullname"
+                  name="fullname"
+                  placeholder="Enter fullname here"
+                  autocomplete="off"
+                  spellcheck="true"
+                />
+                <span class="validation">
+                  (fullname should be atleast 30 character long)
+                </span>
+              </td>
+            </tr>
+
+            <tr>
+              <td><label for="age">Enter Your Age</label></td>
+              <td>
+                <input
+                  type="number"
+                  id="age"
+                  name="age"
+                  placeholder="Enter age here"
+                  autocomplete="off"
+                />
+                <span class="validation">(age in between 0 to 100)</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td><label for="gender">Select Your Gender</label></td>
+              <td>
+                <input type="radio" name="gender" id="gender" value="male" />
+                Male
+                <input type="radio" name="gender" id="gender" value="female" />
+                Female
+
+                <input type="radio" name="gender" id="gender" value="other" />
+                Other
+              </td>
+            </tr>
+
+            <tr>
+              <td><label for="email">Enter Your Email</label></td>
+              <td>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Enter Email here"
+                  autocomplete="off"
+                />
+                <span class="validation">(please enter proper email)</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td><label for="date">Date of Birth</label></td>
+              <td>
+                <input type="date" id="date" name="date" />
+                <span class="validation">(Select your DOB)</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td><label for="username">Enter Your Username</label></td>
+              <td>
+                <input
+                  type="text"
+                  id="username"
+                  name="username"
+                  placeholder="Enter Username here"
+                  autocomplete="off"
+                />
+                <span class="validation">(please enter username)</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td><label for="password">Set password</label></td>
+              <td>
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  placeholder="set password"
+                />
+                <span class="validation"
+                  >(please Enter password 8 character)</span
+                >
+              </td>
+            </tr>
+
+            <tr>
+              <td><label for="course">Select Course</label></td>
+              <td>
+                <select name="course" id="course">
+                  <option value="">--select course--</option>
+                  <option value="bsc">BSC</option>
+                  <option value="bca">BCA</option>
+                  <option value="btech">B.TECH</option>
+                </select>
+              </td>
+            </tr>
+
+            <tr>
+              <td><label for="dept">Department</label></td>
+              <td>
+                <label class="check"
+                  ><input type="checkbox" name="dept" value="CSE" />CSE
+                </label>
+                <label
+                  ><input type="checkbox" name="dept" value="IT" />IT
+                </label class="check">
+                <label
+                  ><input type="checkbox" name="dept" value="ECE" />ECE
+                </label class="check">
+                <label
+                  ><input type="checkbox" name="dept" value="Civil" />Civil
+                </label class="check">
+                <label
+                  ><input type="checkbox" name="dept" value="CSE" />Mech</label
+                >
+              </td>
+            </tr>
+           <tr>
+    <td>
+      <div class="btn">
+        <button class="register">
+            <i class="fa-solid fa-cloud-arrow-up fa-bounce"></i> Register
+        </button>
+        </div>
+    </td>
+</tr>
+
+          </table>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

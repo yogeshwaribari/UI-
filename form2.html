@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/form2.css" />
+  </head>
+  <body>
+    <div class="box">
+      <h1>Registration form</h1>
+      <div class="form-data">
+        <form>
+          <table>
+            <tr>
+              <td class="td-width">
+                <label for="fname">First Name</label>
+              </td>
+              <td>
+                <input type="text" id="fname" name="fname" autocomplete="off" />
+              </td>
+            </tr>
+
+            <tr>
+              <td class="td-width">
+                <label for="lname">Last Name</label>
+              </td>
+              <td><input type="text" name="lname" id="lname" /></td>
+            </tr>
+
+            <tr>
+              <td class="td-width">
+                <label for="nname">Nick Name</label>
+              </td>
+              <td><input type="text" name="nname" id="nname" /></td>
+            </tr>
+
+            <tr>
+              <td class="td-width">
+                <label for="email">e-mail</label>
+              </td>
+              <td>
+                <input
+                  type="email"
+                  name="email"
+                  id="email"
+                  autocomplete="off"
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td class="td-width">
+                <label for="password">password</label>
+              </td>
+              <td><input type="password" name="password" id="password" /></td>
+            </tr>
+
+            <tr>
+              <td class="td-width">
+                <label for="date">Date of Birth</label>
+              </td>
+              <td><input type="date" name="date" id="date" /></td>
+            </tr>
+
+            <tr>
+              <td class="td-width">
+                <label for="gender">Gender</label>
+              </td>
+              <td>
+                <input type="radio" name="gender" id="male" value="male" /> Male
+                <input type="radio" name="gender" id="female" value="female" />
+                Female
+                <input type="radio" name="gender" id="other" value="other" />
+                Other
+              </td>
+            </tr>
+
+            <tr>
+              <td class="td-width">
+                <label for="number">Mobile</label>
+              </td>
+              <td>
+                <input
+                  type="number"
+                  name="number"
+                  id="number"
+                  autocomplete="off"
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td class="td-width">
+                <label for="address">Address</label>
+              </td>
+              <td>
+                <textarea name="address" id="address" rows="3"></textarea>
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td></td>
+
+              <td>
+                <button type="submit" class="submit">submit</button>
+
+                <button type="reset" class="reset">reset</button>
+              </td>
+            </tr>
+          </table>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

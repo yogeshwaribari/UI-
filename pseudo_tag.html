@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      .container {
+        width: 70%;
+        min-height: 100px;
+        border: 1px solid #000;
+        margin: auto;
+        background-color: lightgray;
+      }
+      .container h2 {
+        text-align: center;
+        padding: 10px;
+      }
+      .container p {
+        color: red;
+      }
+      .container h2::before {
+        content: "😀";
+      }
+      .container h2::after {
+        content: ",Html";
+      }
+      .container p::first-line {
+        color: black;
+      }
+      .container p::first-letter {
+        font-size: 40px;
+        color: red;
+      }
+      ::selection {
+        background-color: pink;
+      }
+      input[type="text"] {
+        margin: 20px;
+        padding: 10px;
+        text-align: center;
+        background-color: lightpink;
+      }
+      input[type="text"]::placeholder {
+        color: red;
+      }
+      li::marker {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Welcome to Css</h2>
+      <p>
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Incidunt,
+        quaerat explicabo asperiores quos pariatur minima sequi labore quibusdam
+        qui et. Deserunt aut harum minima officia, ipsum recusandae molestiae
+        voluptates nesciunt laudantium, non provident. Doloremque numquam quas
+        eaque, nemo laboriosam aspernatur!
+      </p>
+
+      <br /><br />
+      <p>
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sint sed quam
+        pariatur corrupti quod accusamus quis, adipisci iusto fugit sequi?
+        Ipsum, quaerat. Vero ea nobis, illo similique consequatur, cupiditate
+        nemo nam dicta esse maiores dolores repellat, quasi cum voluptate velit.
+      </p>
+
+      <input type="text" placeholder="enter name" />
+
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+      </ul>
+    </div>
+  </body>
+</html>

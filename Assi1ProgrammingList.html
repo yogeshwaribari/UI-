@@ -1,0 +1,65 @@
+<!--
+Assignment 3: Favorite Programming Languages List (ul & li)
+Problem Statement
+Create an unordered list of at least six programming languages.
+Apply:
+•	Background color to the list. 
+•	Different font sizes for list items. 
+•	Proper spacing between items. 
+Highlight one favorite language differently.
+CSS Selector Suggestions
+•	Element Selector (ul, li) 
+•	Class Selector (.favorite) 
+•	Descendant Selector (ul li)  
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      .box {
+        width: 50%;
+        min-height: 300px;
+        border: 1px solid #000;
+        margin: auto;
+        margin-top: 150px;
+        background-color: rgb(167, 108, 223);
+      }
+      .box h1 {
+        text-align: center;
+      }
+
+      ul li {
+        font-size: 30px;
+        padding: 30px;
+        display: inline-block;
+      }
+
+      .fav {
+        color: beige;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <h1>Favorite Programming Languages</h1>
+      <ul>
+        <li class="a">Java</li>
+        <li class="fav">
+          <mark style="background-color: greenyellow"> C Programming </mark>
+        </li>
+        <li class="a">HTML</li>
+        <li class="a">CSS</li>
+        <li class="a">JavaScript</li>
+        <li class="a">Python</li>
+      </ul>
+    </div>
+  </body>
+</html>

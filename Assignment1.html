@@ -1,0 +1,103 @@
+<!---Assignment 1: Student Profile Page (Background Color & Font Size)
+Problem Statement
+Create a web page that displays a student's profile containing:
+ Student Name (Heading)
+ Course Name
+ College Name
+ Short Introduction
+Apply:
+ Different background colors to the page and heading.
+ Different font sizes for the heading and paragraph.
+CSS Selector Suggestions
+ Element Selector (body, h1, p)
+ ID Selector (#profile)
+ Class Selector (.info)-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      body {
+        background-color: #e6f7ff;
+        font-family: Arial, sans-serif;
+      }
+      .box {
+        width: 100%;
+        height: 80px;
+        border: 1px solid #000;
+        background-color: #000;
+      }
+      .box h1 {
+        text-align: center;
+        padding: 20px;
+        color: white;
+        font-size: xx-large;
+      }
+      .contain {
+        width: 100%;
+        height: 500px;
+      }
+      .box1 {
+        width: 60%;
+        min-height: 300px;
+
+        margin: auto;
+        margin-top: 20px;
+        background: #2a7b9b;
+        background: linear-gradient(
+          90deg,
+          rgba(42, 123, 155, 1) 0%,
+          rgba(87, 199, 133, 1) 53%,
+          rgba(237, 221, 83, 1) 100%
+        );
+      }
+      #profile {
+        border-radius: 10px;
+        padding: 20px;
+      }
+      .box1 h1 {
+        text-align: center;
+        color: navy;
+      }
+      .box1 h2 {
+        text-align: center;
+      }
+      p {
+        font-size: 20px;
+        text-align: center;
+        padding: 15px;
+      }
+      .info {
+        color: navy;
+        font-size: 22px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <h1>Student's profile</h1>
+    </div>
+    <div class="contain">
+      <div class="box1" id="profile">
+        <h1>Yogeshwari Bari</h1>
+        <h2 class="info">Course : Java full stack</h2>
+        <h2 class="info">
+          College Name : KCE's college of Engineering,Jalgaon
+        </h2>
+        <p>
+          Introduction: I am a Computer Engineering student with a passion for
+          web development and Java programming. I enjoy learning new
+          technologies and building creative projects to improve my technical
+          skills.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

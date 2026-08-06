@@ -1,0 +1,101 @@
+<!----Assignment 2: Product Display Boxes (Display Property)
+Problem Statement
+Create a web page showing three product boxes. Each box should contain:
+ Product Name
+ Product Price
+ Product Description
+Arrange all three boxes in a single row using the display property.
+CSS Selector Suggestions
+ Class Selector (.product)
+ Element Selector (h2, p)
+ Universal-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment2</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      .box {
+        width: 100%;
+        height: 70px;
+        border: 1px solid #000;
+        background-color: #d9b4aa;
+      }
+      .box h1 {
+        text-align: center;
+        margin: auto;
+        color: black;
+        padding: 15px;
+      }
+      .product {
+        width: 100%;
+        min-height: 300px;
+      }
+      .product .pro1 {
+        width: 30%;
+        min-height: 150px;
+        border: 1px solid #000;
+        margin: 20px;
+        display: inline-block;
+        background-color: #d9b4aa;
+        box-shadow:
+          rgba(0, 0, 0, 0.25) 0px 54px 55px,
+          rgba(0, 0, 0, 0.12) 0px -12px 30px,
+          rgba(0, 0, 0, 0.12) 0px 4px 6px,
+          rgba(0, 0, 0, 0.17) 0px 12px 13px,
+          rgba(0, 0, 0, 0.09) 0px -3px 5px;
+      }
+      .pro1 img {
+        width: 100%;
+        height: 300px;
+      }
+      .pro1 h1 {
+        text-align: center;
+        font-weight: 350;
+      }
+      .pro1 p {
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <h1>Product Details</h1>
+    </div>
+    <div class="product">
+      <div class="pro1">
+        <img src="./imgs/pro1.png" alt="product1" />
+        <h1>Serum</h1>
+        <p><b>Price:</b> ₹499</p>
+        <p>
+          Brightens the skin, reduces dark spots, and provides deep nourishment
+          for a healthy glow.
+        </p>
+      </div>
+      <div class="pro1">
+        <img src="./imgs/pro2.png" alt="product2" />
+        <h1>Face Cream</h1>
+        <p><b>Price:</b> ₹999</p>
+        <p>
+          Gently cleanses the skin, removes dirt and excess oil, leaving your
+          face fresh and glowing.
+        </p>
+      </div>
+      <div class="pro1">
+        <img src="./imgs/pro3.png" alt="product3" />
+        <h1>Sunscreen</h1>
+        <p><b>Price:</b> ₹799</p>
+        <p>
+          Protects your skin from harmful UV rays with SPF 50. Lightweight,
+          non-greasy, and suitable for daily use.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
